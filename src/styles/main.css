@@ -1,0 +1,26 @@
+/* Estilos para el scrollbar */
+::-webkit-scrollbar {
+   width: 0px; /* Ancho del scrollbar */
+ }
+ 
+ /* Fondo del scrollbar */
+ ::-webkit-scrollbar-track {
+   background: #eaeaea; /* Color de fondo */
+   border-radius: 0px; /* Bordes redondeados */
+ }
+ 
+ /* Barra del scrollbar */
+ ::-webkit-scrollbar-thumb {
+   background: hsl(0, 0%, 83%); /* Color de la barra */
+   border-radius: 4px; /* Bordes redondeados */
+ }
+ 
+ /* Efecto hover en la barra del scrollbar */
+ ::-webkit-scrollbar-thumb:hover {
+   background: #fbf9ff; /* Color de la barra al pasar el mouse */
+ }
+
+ .scrollable-div {
+  overflow-y: scroll; /* Habilitar scroll vertical */
+  padding: 16px;
+}

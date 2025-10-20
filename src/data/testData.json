@@ -1,0 +1,86 @@
+{
+   "newClientSteps": ["1", "2", "3", "4"],
+   "pendingClients": [
+      {
+         "insurance": "Aetna CVS",
+         "clientName": "Andrea Campoverde",
+         "memberSince": "20th January 2025",
+         "insurancePrice": 350.00,
+         "status": ["1"],
+         "state": "TX",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}, {}
+         ]
+      },
+      {
+         "insurance": "Molina",
+         "clientName": "Ismael Andrade",
+         "memberSince": "11th December 2024",
+         "insurancePrice": 150.00,
+         "status": ["1", "2"],
+         "state": "CA",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}
+         ]
+      },
+      {
+         "insurance": "Blue Cross Blue Shield",
+         "clientName": "Miguel Haro",
+         "memberSince": "2nd January 2025",
+         "insurancePrice": 230.00,
+         "status": ["1", "2", "3"],
+         "state": "CA",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}, {}
+         ]
+      },
+      {
+         "insurance": "United Healthcare",
+         "clientName": "Jazmin Arreaga",
+         "memberSince": "18 January 2025",
+         "insurancePrice": 180.00,
+         "status": ["1"],
+         "state": "CA",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}, {}
+         ]
+      },
+      {
+         "insurance": "Aetna CVS",
+         "clientName": "Amelia Zambrano",
+         "memberSince": "17th January 2025",
+         "insurancePrice": 90.00,
+         "status": ["1"],
+         "state": "ME",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}
+         ]
+      },
+      {
+         "insurance": "Aetna CVS",
+         "clientName": "Martha Estrella",
+         "memberSince": "20th January 2025",
+         "insurancePrice": 140.00,
+         "status": ["1", "2"],
+         "state": "OH",
+         "agentInCharge": "Malak Palomino",
+         "tasksPending": [{}],
+         "comments": [
+            {}, {}, {}, {}
+         ]
+      }
+   ],
+   "payingClients": {
+
+   }
+}

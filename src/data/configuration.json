@@ -1,0 +1,36 @@
+{
+  "rootURL": "http://127.0.0.1:8000/v1",
+  "contexts": {
+    "authContext": {
+      "service": {
+        "baseURL": "/auth",
+        "endpoints": {
+          "loginURL": "/signin",
+          "listOfUsers": "/get-user-list",
+          "userData": "/get-user-data",
+          "logOut": "/log-out"
+        }
+      },
+      "errorCatalog": {
+        "__NOT_AUTHENTICATED__": {
+          "code": "__NOT_AUTHENTICATED__",
+          "description": "The user is not authenticated"
+        }
+      }
+    },
+    "clientsContext": {
+      "service": {
+        "baseURL": "/clients",
+        "endpoints": {
+          "getClients": "/get-clients"
+        }
+      },
+      "errorCatalog": {
+        "__NOT_AUTHENTICATED__": {
+          "code": "__NOT_AUTHENTICATED__",
+          "description": "The user is not authenticated"
+        }
+      }
+    }
+  }
+}
